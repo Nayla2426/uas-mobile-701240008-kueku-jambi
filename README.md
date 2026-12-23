@@ -10,7 +10,7 @@ Aplikasi katalog dan pencatatan kue lokal Jambi berbasis **Flutter 3.x**, **SQLi
 - **Dosen Pengampu:** Ahmad Nasukha, S.Hum., M.S.I
 
 ## Fitur Utama
-- Katalog daftar kue khas/lokal Jambi
+- Katalog daftar kue Jambi
 - Form tambah dan ubah data kue dengan validasi input
 - Halaman detail kue dan ringkasan pesanan
 - CRUD lengkap dengan dialog konfirmasi sebelum hapus
@@ -43,10 +43,10 @@ Aplikasi katalog dan pencatatan kue lokal Jambi berbasis **Flutter 3.x**, **SQLi
 5. Jalankan `flutter run` pada perangkat Android fisik atau emulator.
 
 ## Luaran UAS
-- **APK Release (GitHub Releases `v1.0.0`):** `KueKuJambi_701240008_v1.0.0.apk` *(lengkapi tautan rilis setelah diunggah)*
-- **Laporan PDF:** `Laporan_UAS_701240008_KueKuJambi.pdf`
-- **Video Penjelasan:** *(lengkapi tautan YouTube unlisted / Google Drive setelah diunggah)*
+- APK Release (`v1.0.0`): akan diunggah di GitHub Releases (`KueKuJambi_701240008_v1.0.0.apk`)
+- Laporan PDF: `Laporan_UAS_701240008_KueKuJambi.pdf`
+- Video Penjelasan: tautan YouTube Unlisted / Google Drive (8–12 menit, 720p)
 
 ## Catatan Pemakaian AI
-Sebagian dokumentasi, struktur penjelasan, dan bantuan pengecekan alur/Git menggunakan bantuan AI (Gemini). Seluruh kode, pengujian, dan penjelasan aplikasi diperiksa serta dipahami sendiri.
+Sebagian dokumentasi, struktur penjelasan, dan bantuan pengecekan alur/Git menggunakan bantuan AI (Gemini). Sebagian besar kode, pengujian, dan penjelasan aplikasi diperiksa serta dipahami sendiri.
 
