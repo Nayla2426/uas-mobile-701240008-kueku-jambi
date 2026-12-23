@@ -5,7 +5,7 @@ Aplikasi katalog dan pencatatan kue lokal Jambi berbasis **Flutter 3.x**, **SQLi
 ## Identitas Mahasiswa
 - **Nama:** Nayla Amrina Rosyada
 - **NIM:** 701240008
-- **Mata Kuliah:** Pemrograman Mobile (SIF65005)
+- **Mata Kuliah:** Pemrograman Mobile
 - **Kelas:** SI 5
 - **Dosen Pengampu:** Ahmad Nasukha, S.Hum., M.S.I
 
@@ -48,5 +48,5 @@ Aplikasi katalog dan pencatatan kue lokal Jambi berbasis **Flutter 3.x**, **SQLi
 - Video Penjelasan: tautan YouTube Unlisted / Google Drive (8–12 menit, 720p)
 
 ## Catatan Pemakaian AI
-Sebagian dokumentasi, struktur penjelasan, dan bantuan pengecekan alur/Git menggunakan bantuan AI (Gemini). Sebagian besar kode, pengujian, dan penjelasan aplikasi diperiksa serta dipahami sendiri.
+Struktur penjelasan, dan bantuan pengecekan alur/Git menggunakan bantuan AI (Gemini). Sebagian besar kode, dan penjelasan aplikasi diperiksa serta dipahami sendiri.
 
