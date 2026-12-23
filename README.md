@@ -6,7 +6,7 @@ Aplikasi katalog dan pencatatan kue lokal Jambi berbasis **Flutter 3.x**, **SQLi
 - **Nama:** Nayla Amrina Rosyada
 - **NIM:** 701240008
 - **Mata Kuliah:** Pemrograman Mobile
-- **Kelas:** SI 5
+- **Kelas:** 5A Sistem Informasi
 - **Dosen Pengampu:** Ahmad Nasukha, S.Hum., M.S.I
 
 ## Fitur Utama
@@ -38,9 +38,9 @@ Aplikasi katalog dan pencatatan kue lokal Jambi berbasis **Flutter 3.x**, **SQLi
 ## Cara Menjalankan Proyek
 1. Pastikan Flutter SDK sudah terpasang.
 2. Jalankan `flutter pub get`.
-3. Jalankan `flutter analyze` (pastikan tanpa error).
+3. Jalankan `flutter analyze` pastikan sudah bersih.
 4. Jalankan `flutter test`.
-5. Jalankan `flutter run` pada perangkat Android fisik atau emulator.
+5. Jalankan `flutter run` pada perangkat Android fisik.
 
 ## Luaran UAS
 - APK Release (`v1.0.0`): akan diunggah di GitHub Releases (`KueKuJambi_701240008_v1.0.0.apk`)
@@ -50,3 +50,4 @@ Aplikasi katalog dan pencatatan kue lokal Jambi berbasis **Flutter 3.x**, **SQLi
 ## Catatan Pemakaian AI
 Struktur penjelasan, dan bantuan pengecekan alur/Git menggunakan bantuan AI (Gemini). Sebagian besar kode, dan penjelasan aplikasi diperiksa serta dipahami sendiri.
 
+- Status Analisis: `flutter analyze` bersih (`No issues found!`)
