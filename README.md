@@ -39,8 +39,10 @@ Aplikasi katalog dan pencatatan kue lokal Jambi berbasis **Flutter 3.x**, **SQLi
 1. Pastikan Flutter SDK sudah terpasang.
 2. Jalankan `flutter pub get`.
 3. Jalankan `flutter analyze` pastikan sudah bersih.
+   - Status Analisis: `flutter analyze` bersih (`No issues found!`)
 4. Jalankan `flutter test`.
 5. Jalankan `flutter run` pada perangkat Android fisik.
+   - Status Perangkat: Berhasil di deploy dan diuji di HP android fisik (Realme 12)
 
 ## Luaran UAS
 - APK Release (`v1.0.0`): akan diunggah di GitHub Releases (`KueKuJambi_701240008_v1.0.0.apk`)
@@ -50,4 +52,3 @@ Aplikasi katalog dan pencatatan kue lokal Jambi berbasis **Flutter 3.x**, **SQLi
 ## Catatan Pemakaian AI
 Struktur penjelasan, dan bantuan pengecekan alur/Git menggunakan bantuan AI (Gemini). Sebagian besar kode, dan penjelasan aplikasi diperiksa serta dipahami sendiri.
 
-- Status Analisis: `flutter analyze` bersih (`No issues found!`)
