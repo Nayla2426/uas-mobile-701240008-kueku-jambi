@@ -24,12 +24,16 @@ Aplikasi katalog dan pencatatan kue lokal Jambi berbasis **Flutter 3.x**, **SQLi
 - `provider` (state management)
 
 ## Screenshot Aplikasi
-Simpan minimal 5 tangkapan layar utama di folder `screenshots/` lalu sesuaikan nama filenya:
-1. ![Katalog Kue](screenshots/01_katalog.png)
-2. ![Form Tambah/Ubah Kue](screenshots/02_form_kue.png)
-3. ![Detail Kue](screenshots/03_detail_kue.png)
-4. ![Ringkasan Pesanan](screenshots/04_ringkasan.png)
-5. ![Konfirmasi Hapus / Kondisi Kosong](screenshots/05_konfirmasi_empty.png)
+1. Katalog Kue  
+   ![Katalog Kue](screenshots/01_katalog_kue.png)
+2. Form Tambah Kue  
+   ![Form Tambah/Ubah Kue](screenshots/02_form_tambah_kue.png)
+3. Detail Kue  
+   ![Detail Kue](screenshots/03_detail_kue.png)
+4. Ringkasan Pesanan  
+   ![Ringkasan Pesanan](screenshots/04_ringkasan_pesanan.png)
+5. Konfirmasi Hapus 
+   ![Konfirmasi Hapus](screenshots/05_hapus_data.png)
 
 ## Cara Menjalankan Proyek
 1. Pastikan Flutter SDK sudah terpasang.
