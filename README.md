@@ -45,9 +45,15 @@ Aplikasi katalog dan pencatatan kue lokal Jambi berbasis **Flutter 3.x**, **SQLi
 - Status Perangkat: Berhasil di deploy dan diuji di HP android fisik (Realme 12)
 
 ## Luaran UAS
-- APK Release (`v1.0.0`): [`KueKuJambi_701240008_v1.0.0.apk`] (https://github.com/Nayla2426/uas-mobile-701240008-kueku-jambi/releases/tag/v1.0.0)
+- APK Release (`v1.0.0`): `KueKuJambi_701240008_v1.0.0.apk` (https://github.com/Nayla2426/uas-mobile-701240008-kueku-jambi/releases/tag/v1.0.0)
 - Laporan PDF: `Laporan_UAS_701240008_KueKuJambi.pdf`
-- Video Penjelasan: tautan YouTube Unlisted / Google Drive (8–12 menit, 720p)
+- Video Penjelasan: https://youtu.be/mWG8on-7SAM?si=DA--M31NZcBNTed8
+
+## Diagram Alur & Konteks Sistem
+- **Flowchart Alur Aplikasi Kueku**
+![Flowchart Alur Aplikasi Kueku](docs/flowchart.jpg)
+- **Diagram Aliran Data (DFD) Level 0**
+![DFD Level 0 Sistem Kueku](docs/DFD.jpg)
 
 ## Catatan Pemakaian AI
 Struktur penjelasan, dan bantuan pengecekan alur/Git menggunakan bantuan AI (Gemini). Sebagian besar kode, dan penjelasan aplikasi diperiksa serta dipahami sendiri.
